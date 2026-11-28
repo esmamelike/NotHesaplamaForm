@@ -26,8 +26,8 @@ namespace NotHesaplamaForm
             }
             else
             {
-                MessageBox.Show("Lütfen vize ve final için geçerli sayısal değerler girin.", "Hatalı Giriş");
+                MessageBox.Show("Lütfen vize ve final için geçerli sayısal değerler girin.", "Uyarı");
             }
         }
     }
-}
+}GridItem add .
